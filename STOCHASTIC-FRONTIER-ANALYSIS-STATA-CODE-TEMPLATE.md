@@ -1,6 +1,6 @@
                                                 Welcome to the Stochastic-Frontier-Analysis-Poster-PMRC wiki!
 
-![includeimage](https://www.researchgate.net/profile/Sebastian-Lakner/publication/221899452/figure/fig2/AS:667682726756376@1536199375752/The-estimation-of-the-stochastic-frontier-model-Source-Own-presentation-based-on-Coelli.png)
+![](https://www.researchgate.net/profile/Sebastian-Lakner/publication/221899452/figure/fig2/AS:667682726756376@1536199375752/The-estimation-of-the-stochastic-frontier-model-Source-Own-presentation-based-on-Coelli.png)
 
 /STOCHASTIC FRONTIER ANALYSIS STATA CODE TEMPLATE/
 /Use Panel Data 1/
