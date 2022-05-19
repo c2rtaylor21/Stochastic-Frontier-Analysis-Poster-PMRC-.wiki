@@ -1,6 +1,6 @@
-Welcome to the Stochastic-Frontier-Analysis-Poster-PMRC wiki!
+1. Welcome to the Stochastic-Frontier-Analysis-Poster-PMRC wiki!
 
-/STATA CODE TEMPLATE/
+/STOCHASTIC FRONTIER ANALYSIS STATA CODE TEMPLATE/
 
 /Use Panel Data 1/
 
