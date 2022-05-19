@@ -18,7 +18,11 @@ xtset code yr
 
 /Make sure variables are logged/
 
-gen lnDV = log(DV) gen lnIV1 = log(IV1) gen lnIV2 = log(IV1)
+gen lnDV = log(DV) 
+
+gen lnIV1 = log(IV1) 
+
+gen lnIV2 = log(IV1)
 
 /sfpanel command DV, IVs, Model type (True fixed effects, distribution type (truncated normal, exponential, gamma, half normal)/
 
