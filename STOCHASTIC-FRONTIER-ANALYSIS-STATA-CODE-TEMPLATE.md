@@ -1,5 +1,5 @@
                                                 Welcome to the Stochastic-Frontier-Analysis-Poster-PMRC wiki!
-!(https://www.researchgate.net/profile/Douglas_Sutherland2/publication/5205244/figure/fig4/AS:638788611104770@1529310481571/Stochastic-frontier-analysis.png)[SFA Image]
+![SFA Image](/https://www.researchgate.net/profile/Douglas_Sutherland2/publication/5205244/figure/fig4/AS:638788611104770@1529310481571/Stochastic-frontier-analysis.png)
 
 
 /STOCHASTIC FRONTIER ANALYSIS STATA CODE TEMPLATE/
